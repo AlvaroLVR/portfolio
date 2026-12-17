@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 150" width="840" height="150" role="img" aria-label="Accedia FP">
+  
+  <text x="20" y="128.5" fill="#FFFFFF" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="146">Accedia FP</text>
+
+  
+  <g fill="#1176ED">
+    <path d="M 760 27 L 789.5 53 Q 792.2 55 789.5 57 L 760 83 Q 756.8 86.2 757.8 80.5 L 770.4 57 Q 771.4 55 770.4 53 L 757.8 29.5 Q 756.8 23.8 760 27 Z" />
+    <path transform="translate(27.8, 0)" d="M 760 27 L 789.5 53 Q 792.2 55 789.5 57 L 760 83 Q 756.8 86.2 757.8 80.5 L 770.4 57 Q 771.4 55 770.4 53 L 757.8 29.5 Q 756.8 23.8 760 27 Z" />
+  </g>
+</svg>
