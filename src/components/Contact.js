@@ -10,47 +10,40 @@ export default function Contact() {
   return (
     <div className='col-md-9 bg-dark text-white container-fluid d-flex flex-column' style={{ height: '100vh', backgroundImage: `url(${background})`, backgroundSize: 'cover' }}>
 
-      <h4 className='text-white mt-3'>Contact me</h4>
-
       <div className='row d-flex justify-content-center' >
-        <div className='col-md-8 d-flex flex-column justify-content-center' style={{ height: '80vh' }}>
-          <h4 className='text-white text-center'>Are you interested in my work? Put in contact with me! </h4>
+        <div className='col-md-8 d-flex flex-column justify-content-center' style={{ height: '100vh' }}>
           
           <form   >
             <div className='border rounded-2 p-3'>
               <div class="row g-3">
-                <div class="col">
+                <div class="col mb-3">
 
-                  <input type="text" id='name' class="form-control text-white bg-dark"  placeholder="name"  required />
-                  <label className='text-white' for="name" >Name</label>
-
+                  <input type="text" id='name' class="form-control text-white bg-dark"  placeholder="Nombre"  required />
+                  
                 </div>
-                <div class="col">
+                <div class="col mb-3">
 
                   <input type="email" id='email' class="form-control text-white bg-dark"  placeholder="name@example.com" required  />
-                  <label className='text-white' for="email">Email</label>
 
                 </div>
               </div>
               <div class="row g-3">
-                <div class="col">
+                <div class="col mb-3">
 
-                  <input type="text" id='subject' class="form-control text-white bg-dark "  placeholder="Subject"  required />
-                  <label className='text-white' for="subject">Subject</label>
+                  <input type="text" id='subject' class="form-control text-white bg-dark "  placeholder="Asunto"  required />
 
                 </div>
               </div>
               <div class="row g-3">
-                <div class="col">
+                <div class="col mb-3">
 
-                  <textarea id='message' type='text' class="form-control text-white bg-dark" placeholder="Leave a comment here"  style={{ height: '100px' }}></textarea>
-                  <label className='text-white' for="message">Comments</label>
+                  <textarea id='message' type='text' class="form-control text-white bg-dark" placeholder="Deja tu mensaje"  style={{ height: '100px' }}></textarea>
 
                 </div>
               </div>
               <div className='row g-3 mt-1'>
                 <div className='col-md-2 '>
-                  <button type="submit" class="btn btn-outline-light">Send</button>
+                  <button type="submit" class="btn btn-outline-light">Enviar</button>
                 </div>
               </div>
             </div>

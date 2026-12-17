@@ -33,3 +33,36 @@
   position: relative;
   left: 10px;
 }/*# sourceMappingURL=style.css.map */
+
+.scroll-formacion {
+  overflow-x: auto;
+  overflow-y: hidden;
+  min-width: 0;
+  padding-bottom: 10px;
+}
+
+/* Chrome, Edge y Safari: barra fina, redondeada y sin flechas */
+.scroll-formacion::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scroll-formacion::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-formacion::-webkit-scrollbar-thumb {
+  background-color: #6c757d;
+  border-radius: 999px;
+}
+
+.scroll-formacion::-webkit-scrollbar-thumb:hover {
+  background-color: #198754; /* Cambia a #adb5bd si prefieres un tono gris neutro */
+}
+
+/* Firefox y navegadores sin soporte para ::-webkit-scrollbar */
+@supports not selector(::-webkit-scrollbar) {
+  .scroll-formacion {
+    scrollbar-width: thin;
+    scrollbar-color: #6c757d transparent;
+  }
+}
